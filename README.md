@@ -1,1 +1,4 @@
 # ANALITIK-VISUALISASI-DATA_SEMESTER-2
+Nama : Muhammad Ihsan Kamil
+NIM  : 2509116035
+Kelas: A 2025
